@@ -3,23 +3,20 @@
 from pathlib import Path
 import pandas as pd
 
-# ---------- Caminhos ----------
 RAIZ = Path(__file__).resolve().parent.parent
 DATA = RAIZ / "data"
 ARQ_BRUTO = DATA / "Wholesale customers data.csv"
 
-# ---------- PARÂMETROS (alterar só aqui) ----------
 MIN_CONF = 0.6
 MIN_LIFT = 1.2
-MAX_LEN = None                      # None = sem limite
+MAX_LEN = None                      
 SUPORTES = {
     2: [0.10, 0.15, 0.20, 0.30],
     3: [0.04, 0.06, 0.08, 0.10],
 }
-TOP_N = 20                          # regras exibidas por rodada no resumo.txt
-UMA_REGRA_POR_ITEMSET = True        # no ranking, mantém só a melhor direção de cada itemset
+TOP_N = 20                          
+UMA_REGRA_POR_ITEMSET = True        
 
-# ---------- Preparo ----------
 COLS_GASTO = ["Fresh", "Milk", "Grocery", "Frozen", "Detergents_Paper", "Delicassen"]
 LABELS = {2: ["Baixo", "Alto"], 3: ["Baixo", "Medio", "Alto"]}
 FAIXAS = tuple(SUPORTES)
@@ -57,7 +54,6 @@ def garantir_dados():
             preparar(k)
 
 
-# ---------- Leitura ----------
 def carregar_onehot(k):
     return pd.read_csv(DATA / f"itens_{k}f.csv").astype(bool)
 
@@ -66,7 +62,6 @@ def carregar_transacoes(k):
     return pd.read_csv(DATA / f"transacoes_{k}f.csv", header=None).values.tolist()
 
 
-# ---------- Saída ----------
 def pasta_saida(metodo):
     base = DATA / metodo
     (base / "itemsets").mkdir(parents=True, exist_ok=True)
