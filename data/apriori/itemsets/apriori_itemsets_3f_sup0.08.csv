@@ -1,0 +1,448 @@
+itemset,support
+Channel=Horeca,0.6772727272727272
+Channel=Horeca | Delicassen=Alto,0.18636363636363637
+Channel=Horeca | Delicassen=Alto | Detergents_Paper=Medio,0.09318181818181819
+Channel=Horeca | Delicassen=Alto | Fresh=Alto,0.09772727272727273
+Channel=Horeca | Delicassen=Alto | Frozen=Alto,0.10227272727272728
+Channel=Horeca | Delicassen=Alto | Milk=Medio,0.09545454545454546
+Channel=Horeca | Delicassen=Alto | Region=Outra,0.13636363636363635
+Channel=Horeca | Delicassen=Baixo,0.25227272727272726
+Channel=Horeca | Delicassen=Baixo | Detergents_Paper=Baixo,0.12272727272727273
+Channel=Horeca | Delicassen=Baixo | Detergents_Paper=Baixo | Grocery=Baixo,0.09772727272727273
+Channel=Horeca | Delicassen=Baixo | Detergents_Paper=Baixo | Grocery=Baixo | Milk=Baixo,0.08409090909090909
+Channel=Horeca | Delicassen=Baixo | Detergents_Paper=Baixo | Milk=Baixo,0.1
+Channel=Horeca | Delicassen=Baixo | Detergents_Paper=Baixo | Region=Outra,0.09772727272727273
+Channel=Horeca | Delicassen=Baixo | Detergents_Paper=Medio,0.10909090909090909
+Channel=Horeca | Delicassen=Baixo | Fresh=Baixo,0.08636363636363636
+Channel=Horeca | Delicassen=Baixo | Fresh=Medio,0.10227272727272728
+Channel=Horeca | Delicassen=Baixo | Frozen=Baixo,0.10227272727272728
+Channel=Horeca | Delicassen=Baixo | Frozen=Baixo | Region=Outra,0.08181818181818182
+Channel=Horeca | Delicassen=Baixo | Grocery=Baixo,0.15227272727272728
+Channel=Horeca | Delicassen=Baixo | Grocery=Baixo | Milk=Baixo,0.12045454545454545
+Channel=Horeca | Delicassen=Baixo | Grocery=Baixo | Milk=Baixo | Region=Outra,0.09545454545454546
+Channel=Horeca | Delicassen=Baixo | Grocery=Baixo | Region=Outra,0.11818181818181818
+Channel=Horeca | Delicassen=Baixo | Milk=Baixo,0.16363636363636364
+Channel=Horeca | Delicassen=Baixo | Milk=Baixo | Region=Outra,0.12727272727272726
+Channel=Horeca | Delicassen=Baixo | Region=Outra,0.19090909090909092
+Channel=Horeca | Delicassen=Medio,0.23863636363636365
+Channel=Horeca | Delicassen=Medio | Detergents_Paper=Baixo,0.1318181818181818
+Channel=Horeca | Delicassen=Medio | Detergents_Paper=Baixo | Milk=Baixo,0.08181818181818182
+Channel=Horeca | Delicassen=Medio | Detergents_Paper=Baixo | Region=Outra,0.08409090909090909
+Channel=Horeca | Delicassen=Medio | Detergents_Paper=Medio,0.09090909090909091
+Channel=Horeca | Delicassen=Medio | Fresh=Alto,0.09772727272727273
+Channel=Horeca | Delicassen=Medio | Frozen=Alto,0.09772727272727273
+Channel=Horeca | Delicassen=Medio | Grocery=Baixo,0.1159090909090909
+Channel=Horeca | Delicassen=Medio | Grocery=Medio,0.11363636363636363
+Channel=Horeca | Delicassen=Medio | Milk=Baixo,0.12045454545454545
+Channel=Horeca | Delicassen=Medio | Milk=Medio,0.10681818181818181
+Channel=Horeca | Delicassen=Medio | Milk=Medio | Region=Outra,0.08181818181818182
+Channel=Horeca | Delicassen=Medio | Region=Outra,0.15227272727272728
+Channel=Horeca | Detergents_Paper=Baixo,0.33181818181818185
+Channel=Horeca | Detergents_Paper=Baixo | Fresh=Alto,0.11818181818181818
+Channel=Horeca | Detergents_Paper=Baixo | Fresh=Baixo,0.09318181818181819
+Channel=Horeca | Detergents_Paper=Baixo | Fresh=Medio,0.12045454545454545
+Channel=Horeca | Detergents_Paper=Baixo | Fresh=Medio | Grocery=Baixo,0.08181818181818182
+Channel=Horeca | Detergents_Paper=Baixo | Fresh=Medio | Milk=Baixo,0.08863636363636364
+Channel=Horeca | Detergents_Paper=Baixo | Fresh=Medio | Region=Outra,0.09090909090909091
+Channel=Horeca | Detergents_Paper=Baixo | Frozen=Alto,0.1159090909090909
+Channel=Horeca | Detergents_Paper=Baixo | Frozen=Baixo,0.09545454545454546
+Channel=Horeca | Detergents_Paper=Baixo | Frozen=Medio,0.12045454545454545
+Channel=Horeca | Detergents_Paper=Baixo | Frozen=Medio | Grocery=Baixo,0.09090909090909091
+Channel=Horeca | Detergents_Paper=Baixo | Frozen=Medio | Region=Outra,0.08636363636363636
+Channel=Horeca | Detergents_Paper=Baixo | Grocery=Baixo,0.21818181818181817
+Channel=Horeca | Detergents_Paper=Baixo | Grocery=Baixo | Milk=Baixo,0.15454545454545454
+Channel=Horeca | Detergents_Paper=Baixo | Grocery=Baixo | Milk=Baixo | Region=Outra,0.10909090909090909
+Channel=Horeca | Detergents_Paper=Baixo | Grocery=Baixo | Region=Outra,0.1590909090909091
+Channel=Horeca | Detergents_Paper=Baixo | Grocery=Medio,0.09772727272727273
+Channel=Horeca | Detergents_Paper=Baixo | Milk=Baixo,0.20227272727272727
+Channel=Horeca | Detergents_Paper=Baixo | Milk=Baixo | Region=Outra,0.13863636363636364
+Channel=Horeca | Detergents_Paper=Baixo | Milk=Medio,0.09772727272727273
+Channel=Horeca | Detergents_Paper=Baixo | Region=Outra,0.23863636363636365
+Channel=Horeca | Detergents_Paper=Medio,0.29318181818181815
+Channel=Horeca | Detergents_Paper=Medio | Fresh=Alto,0.1318181818181818
+Channel=Horeca | Detergents_Paper=Medio | Fresh=Alto | Region=Outra,0.09772727272727273
+Channel=Horeca | Detergents_Paper=Medio | Fresh=Medio,0.09090909090909091
+Channel=Horeca | Detergents_Paper=Medio | Frozen=Alto,0.1409090909090909
+Channel=Horeca | Detergents_Paper=Medio | Frozen=Alto | Region=Outra,0.09772727272727273
+Channel=Horeca | Detergents_Paper=Medio | Grocery=Baixo,0.11136363636363636
+Channel=Horeca | Detergents_Paper=Medio | Grocery=Baixo | Region=Outra,0.08181818181818182
+Channel=Horeca | Detergents_Paper=Medio | Grocery=Medio,0.15681818181818183
+Channel=Horeca | Detergents_Paper=Medio | Grocery=Medio | Milk=Medio,0.08181818181818182
+Channel=Horeca | Detergents_Paper=Medio | Grocery=Medio | Region=Outra,0.10909090909090909
+Channel=Horeca | Detergents_Paper=Medio | Milk=Baixo,0.11136363636363636
+Channel=Horeca | Detergents_Paper=Medio | Milk=Medio,0.13863636363636364
+Channel=Horeca | Detergents_Paper=Medio | Milk=Medio | Region=Outra,0.1
+Channel=Horeca | Detergents_Paper=Medio | Region=Outra,0.20681818181818182
+Channel=Horeca | Fresh=Alto,0.2590909090909091
+Channel=Horeca | Fresh=Alto | Frozen=Alto,0.1409090909090909
+Channel=Horeca | Fresh=Alto | Frozen=Alto | Region=Outra,0.10454545454545454
+Channel=Horeca | Fresh=Alto | Grocery=Baixo,0.11136363636363636
+Channel=Horeca | Fresh=Alto | Grocery=Medio,0.11136363636363636
+Channel=Horeca | Fresh=Alto | Grocery=Medio | Region=Outra,0.08409090909090909
+Channel=Horeca | Fresh=Alto | Milk=Baixo,0.1159090909090909
+Channel=Horeca | Fresh=Alto | Milk=Medio,0.10227272727272728
+Channel=Horeca | Fresh=Alto | Region=Outra,0.18636363636363637
+Channel=Horeca | Fresh=Baixo,0.19318181818181818
+Channel=Horeca | Fresh=Baixo | Frozen=Baixo,0.09090909090909091
+Channel=Horeca | Fresh=Baixo | Grocery=Baixo,0.09772727272727273
+Channel=Horeca | Fresh=Baixo | Milk=Baixo,0.08409090909090909
+Channel=Horeca | Fresh=Baixo | Region=Outra,0.1409090909090909
+Channel=Horeca | Fresh=Medio,0.225
+Channel=Horeca | Fresh=Medio | Frozen=Alto,0.08863636363636364
+Channel=Horeca | Fresh=Medio | Grocery=Baixo,0.125
+Channel=Horeca | Fresh=Medio | Grocery=Baixo | Milk=Baixo,0.08636363636363636
+Channel=Horeca | Fresh=Medio | Grocery=Baixo | Region=Outra,0.09090909090909091
+Channel=Horeca | Fresh=Medio | Grocery=Medio,0.08181818181818182
+Channel=Horeca | Fresh=Medio | Milk=Baixo,0.125
+Channel=Horeca | Fresh=Medio | Milk=Baixo | Region=Outra,0.08409090909090909
+Channel=Horeca | Fresh=Medio | Region=Outra,0.15227272727272728
+Channel=Horeca | Frozen=Alto,0.27045454545454545
+Channel=Horeca | Frozen=Alto | Grocery=Baixo,0.12045454545454545
+Channel=Horeca | Frozen=Alto | Grocery=Baixo | Region=Outra,0.08863636363636364
+Channel=Horeca | Frozen=Alto | Grocery=Medio,0.1159090909090909
+Channel=Horeca | Frozen=Alto | Milk=Baixo,0.125
+Channel=Horeca | Frozen=Alto | Milk=Medio,0.1
+Channel=Horeca | Frozen=Alto | Region=Outra,0.18636363636363637
+Channel=Horeca | Frozen=Baixo,0.2
+Channel=Horeca | Frozen=Baixo | Grocery=Baixo,0.09318181818181819
+Channel=Horeca | Frozen=Baixo | Milk=Baixo,0.09545454545454546
+Channel=Horeca | Frozen=Baixo | Region=Outra,0.15681818181818183
+Channel=Horeca | Frozen=Medio,0.20681818181818182
+Channel=Horeca | Frozen=Medio | Grocery=Baixo,0.12045454545454545
+Channel=Horeca | Frozen=Medio | Grocery=Baixo | Milk=Baixo,0.08636363636363636
+Channel=Horeca | Frozen=Medio | Grocery=Baixo | Region=Outra,0.08181818181818182
+Channel=Horeca | Frozen=Medio | Milk=Baixo,0.10454545454545454
+Channel=Horeca | Frozen=Medio | Region=Outra,0.13636363636363635
+Channel=Horeca | Grocery=Baixo,0.3340909090909091
+Channel=Horeca | Grocery=Baixo | Milk=Baixo,0.22045454545454546
+Channel=Horeca | Grocery=Baixo | Milk=Baixo | Region=Outra,0.15681818181818183
+Channel=Horeca | Grocery=Baixo | Milk=Medio,0.10227272727272728
+Channel=Horeca | Grocery=Baixo | Region=Outra,0.2409090909090909
+Channel=Horeca | Grocery=Medio,0.27045454545454545
+Channel=Horeca | Grocery=Medio | Milk=Baixo,0.1
+Channel=Horeca | Grocery=Medio | Milk=Medio,0.12954545454545455
+Channel=Horeca | Grocery=Medio | Milk=Medio | Region=Outra,0.09772727272727273
+Channel=Horeca | Grocery=Medio | Region=Outra,0.18636363636363637
+Channel=Horeca | Milk=Alto,0.09318181818181819
+Channel=Horeca | Milk=Baixo,0.325
+Channel=Horeca | Milk=Baixo | Region=Outra,0.22045454545454546
+Channel=Horeca | Milk=Medio,0.2590909090909091
+Channel=Horeca | Milk=Medio | Region=Outra,0.19545454545454546
+Channel=Horeca | Region=Lisboa,0.1340909090909091
+Channel=Horeca | Region=Outra,0.47954545454545455
+Channel=Retail,0.32272727272727275
+Channel=Retail | Delicassen=Alto,0.14772727272727273
+Channel=Retail | Delicassen=Alto | Detergents_Paper=Alto,0.125
+Channel=Retail | Delicassen=Alto | Detergents_Paper=Alto | Grocery=Alto,0.11818181818181818
+Channel=Retail | Delicassen=Alto | Detergents_Paper=Alto | Grocery=Alto | Milk=Alto,0.10227272727272728
+Channel=Retail | Delicassen=Alto | Detergents_Paper=Alto | Grocery=Alto | Region=Outra,0.08863636363636364
+Channel=Retail | Delicassen=Alto | Detergents_Paper=Alto | Milk=Alto,0.10909090909090909
+Channel=Retail | Delicassen=Alto | Detergents_Paper=Alto | Region=Outra,0.09318181818181819
+Channel=Retail | Delicassen=Alto | Grocery=Alto,0.12272727272727273
+Channel=Retail | Delicassen=Alto | Grocery=Alto | Milk=Alto,0.10681818181818181
+Channel=Retail | Delicassen=Alto | Grocery=Alto | Region=Outra,0.09318181818181819
+Channel=Retail | Delicassen=Alto | Milk=Alto,0.12272727272727273
+Channel=Retail | Delicassen=Alto | Milk=Alto | Region=Outra,0.09090909090909091
+Channel=Retail | Delicassen=Alto | Region=Outra,0.11136363636363636
+Channel=Retail | Delicassen=Baixo,0.08181818181818182
+Channel=Retail | Delicassen=Medio,0.09318181818181819
+Channel=Retail | Delicassen=Medio | Detergents_Paper=Alto,0.08636363636363636
+Channel=Retail | Detergents_Paper=Alto,0.2818181818181818
+Channel=Retail | Detergents_Paper=Alto | Fresh=Baixo,0.1340909090909091
+Channel=Retail | Detergents_Paper=Alto | Fresh=Baixo | Grocery=Alto,0.125
+Channel=Retail | Detergents_Paper=Alto | Fresh=Baixo | Grocery=Alto | Milk=Alto,0.09772727272727273
+Channel=Retail | Detergents_Paper=Alto | Fresh=Baixo | Grocery=Alto | Region=Outra,0.08409090909090909
+Channel=Retail | Detergents_Paper=Alto | Fresh=Baixo | Milk=Alto,0.10454545454545454
+Channel=Retail | Detergents_Paper=Alto | Fresh=Baixo | Region=Outra,0.09090909090909091
+Channel=Retail | Detergents_Paper=Alto | Fresh=Medio,0.09318181818181819
+Channel=Retail | Detergents_Paper=Alto | Frozen=Baixo,0.12272727272727273
+Channel=Retail | Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto,0.10681818181818181
+Channel=Retail | Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto | Milk=Alto,0.08181818181818182
+Channel=Retail | Detergents_Paper=Alto | Frozen=Baixo | Milk=Alto,0.08863636363636364
+Channel=Retail | Detergents_Paper=Alto | Frozen=Baixo | Region=Outra,0.09318181818181819
+Channel=Retail | Detergents_Paper=Alto | Frozen=Medio,0.10681818181818181
+Channel=Retail | Detergents_Paper=Alto | Frozen=Medio | Grocery=Alto,0.09318181818181819
+Channel=Retail | Detergents_Paper=Alto | Frozen=Medio | Milk=Alto,0.08636363636363636
+Channel=Retail | Detergents_Paper=Alto | Grocery=Alto,0.24772727272727274
+Channel=Retail | Detergents_Paper=Alto | Grocery=Alto | Milk=Alto,0.20681818181818182
+Channel=Retail | Detergents_Paper=Alto | Grocery=Alto | Milk=Alto | Region=Outra,0.15227272727272728
+Channel=Retail | Detergents_Paper=Alto | Grocery=Alto | Region=Outra,0.17954545454545454
+Channel=Retail | Detergents_Paper=Alto | Milk=Alto,0.22272727272727272
+Channel=Retail | Detergents_Paper=Alto | Milk=Alto | Region=Outra,0.16590909090909092
+Channel=Retail | Detergents_Paper=Alto | Region=Outra,0.20681818181818182
+Channel=Retail | Fresh=Baixo,0.1409090909090909
+Channel=Retail | Fresh=Baixo | Grocery=Alto,0.12954545454545455
+Channel=Retail | Fresh=Baixo | Grocery=Alto | Milk=Alto,0.1
+Channel=Retail | Fresh=Baixo | Grocery=Alto | Region=Outra,0.08863636363636364
+Channel=Retail | Fresh=Baixo | Milk=Alto,0.10681818181818181
+Channel=Retail | Fresh=Baixo | Region=Outra,0.09545454545454546
+Channel=Retail | Fresh=Medio,0.10681818181818181
+Channel=Retail | Fresh=Medio | Milk=Alto,0.08636363636363636
+Channel=Retail | Frozen=Baixo,0.1340909090909091
+Channel=Retail | Frozen=Baixo | Grocery=Alto,0.11363636363636363
+Channel=Retail | Frozen=Baixo | Grocery=Alto | Milk=Alto,0.08636363636363636
+Channel=Retail | Frozen=Baixo | Grocery=Alto | Region=Outra,0.08636363636363636
+Channel=Retail | Frozen=Baixo | Milk=Alto,0.09545454545454546
+Channel=Retail | Frozen=Baixo | Region=Outra,0.10227272727272728
+Channel=Retail | Frozen=Medio,0.125
+Channel=Retail | Frozen=Medio | Grocery=Alto,0.09772727272727273
+Channel=Retail | Frozen=Medio | Grocery=Alto | Milk=Alto,0.08409090909090909
+Channel=Retail | Frozen=Medio | Milk=Alto,0.09545454545454546
+Channel=Retail | Frozen=Medio | Region=Outra,0.09090909090909091
+Channel=Retail | Grocery=Alto,0.26136363636363635
+Channel=Retail | Grocery=Alto | Milk=Alto,0.2159090909090909
+Channel=Retail | Grocery=Alto | Milk=Alto | Region=Outra,0.16136363636363638
+Channel=Retail | Grocery=Alto | Region=Outra,0.19318181818181818
+Channel=Retail | Milk=Alto,0.2409090909090909
+Channel=Retail | Milk=Alto | Region=Outra,0.18181818181818182
+Channel=Retail | Region=Outra,0.23863636363636365
+Delicassen=Alto,0.3340909090909091
+Delicassen=Alto | Detergents_Paper=Alto,0.1409090909090909
+Delicassen=Alto | Detergents_Paper=Alto | Grocery=Alto,0.1318181818181818
+Delicassen=Alto | Detergents_Paper=Alto | Grocery=Alto | Milk=Alto,0.11136363636363636
+Delicassen=Alto | Detergents_Paper=Alto | Grocery=Alto | Region=Outra,0.09772727272727273
+Delicassen=Alto | Detergents_Paper=Alto | Milk=Alto,0.11818181818181818
+Delicassen=Alto | Detergents_Paper=Alto | Milk=Alto | Region=Outra,0.08409090909090909
+Delicassen=Alto | Detergents_Paper=Alto | Region=Outra,0.10454545454545454
+Delicassen=Alto | Detergents_Paper=Medio,0.11363636363636363
+Delicassen=Alto | Detergents_Paper=Medio | Region=Outra,0.08636363636363636
+Delicassen=Alto | Fresh=Alto,0.14772727272727273
+Delicassen=Alto | Fresh=Alto | Frozen=Alto,0.08636363636363636
+Delicassen=Alto | Fresh=Alto | Region=Outra,0.11136363636363636
+Delicassen=Alto | Fresh=Baixo,0.09318181818181819
+Delicassen=Alto | Fresh=Medio,0.09318181818181819
+Delicassen=Alto | Frozen=Alto,0.13636363636363635
+Delicassen=Alto | Frozen=Alto | Region=Outra,0.09545454545454546
+Delicassen=Alto | Frozen=Baixo,0.08409090909090909
+Delicassen=Alto | Frozen=Medio,0.11363636363636363
+Delicassen=Alto | Frozen=Medio | Region=Outra,0.08181818181818182
+Delicassen=Alto | Grocery=Alto,0.16590909090909092
+Delicassen=Alto | Grocery=Alto | Milk=Alto,0.1340909090909091
+Delicassen=Alto | Grocery=Alto | Milk=Alto | Region=Outra,0.09545454545454546
+Delicassen=Alto | Grocery=Alto | Region=Outra,0.125
+Delicassen=Alto | Grocery=Medio,0.10227272727272728
+Delicassen=Alto | Milk=Alto,0.17272727272727273
+Delicassen=Alto | Milk=Alto | Region=Outra,0.125
+Delicassen=Alto | Milk=Medio,0.11818181818181818
+Delicassen=Alto | Milk=Medio | Region=Outra,0.09545454545454546
+Delicassen=Alto | Region=Outra,0.24772727272727274
+Delicassen=Baixo,0.3340909090909091
+Delicassen=Baixo | Detergents_Paper=Alto,0.09090909090909091
+Delicassen=Baixo | Detergents_Paper=Baixo,0.12272727272727273
+Delicassen=Baixo | Detergents_Paper=Baixo | Grocery=Baixo,0.09772727272727273
+Delicassen=Baixo | Detergents_Paper=Baixo | Grocery=Baixo | Milk=Baixo,0.08409090909090909
+Delicassen=Baixo | Detergents_Paper=Baixo | Milk=Baixo,0.1
+Delicassen=Baixo | Detergents_Paper=Baixo | Region=Outra,0.09772727272727273
+Delicassen=Baixo | Detergents_Paper=Medio,0.12045454545454545
+Delicassen=Baixo | Detergents_Paper=Medio | Region=Outra,0.08863636363636364
+Delicassen=Baixo | Fresh=Baixo,0.125
+Delicassen=Baixo | Fresh=Baixo | Region=Outra,0.08863636363636364
+Delicassen=Baixo | Fresh=Medio,0.13863636363636364
+Delicassen=Baixo | Fresh=Medio | Region=Outra,0.10454545454545454
+Delicassen=Baixo | Frozen=Baixo,0.15
+Delicassen=Baixo | Frozen=Baixo | Region=Outra,0.12045454545454545
+Delicassen=Baixo | Frozen=Medio,0.10681818181818181
+Delicassen=Baixo | Grocery=Alto,0.08181818181818182
+Delicassen=Baixo | Grocery=Baixo,0.15227272727272728
+Delicassen=Baixo | Grocery=Baixo | Milk=Baixo,0.12045454545454545
+Delicassen=Baixo | Grocery=Baixo | Milk=Baixo | Region=Outra,0.09545454545454546
+Delicassen=Baixo | Grocery=Baixo | Region=Outra,0.11818181818181818
+Delicassen=Baixo | Grocery=Medio,0.1
+Delicassen=Baixo | Milk=Baixo,0.17045454545454544
+Delicassen=Baixo | Milk=Baixo | Region=Outra,0.1318181818181818
+Delicassen=Baixo | Milk=Medio,0.08863636363636364
+Delicassen=Baixo | Region=Outra,0.2545454545454545
+Delicassen=Medio,0.33181818181818185
+Delicassen=Medio | Detergents_Paper=Alto,0.10227272727272728
+Delicassen=Medio | Detergents_Paper=Baixo,0.1318181818181818
+Delicassen=Medio | Detergents_Paper=Baixo | Milk=Baixo,0.08181818181818182
+Delicassen=Medio | Detergents_Paper=Baixo | Region=Outra,0.08409090909090909
+Delicassen=Medio | Detergents_Paper=Medio,0.09772727272727273
+Delicassen=Medio | Fresh=Alto,0.1159090909090909
+Delicassen=Medio | Fresh=Baixo,0.1159090909090909
+Delicassen=Medio | Fresh=Medio,0.1
+Delicassen=Medio | Frozen=Alto,0.12045454545454545
+Delicassen=Medio | Frozen=Alto | Region=Outra,0.08181818181818182
+Delicassen=Medio | Frozen=Baixo,0.1
+Delicassen=Medio | Frozen=Medio,0.11136363636363636
+Delicassen=Medio | Grocery=Alto,0.08636363636363636
+Delicassen=Medio | Grocery=Baixo,0.1159090909090909
+Delicassen=Medio | Grocery=Medio,0.12954545454545455
+Delicassen=Medio | Grocery=Medio | Region=Outra,0.09090909090909091
+Delicassen=Medio | Milk=Alto,0.08636363636363636
+Delicassen=Medio | Milk=Baixo,0.12045454545454545
+Delicassen=Medio | Milk=Medio,0.125
+Delicassen=Medio | Milk=Medio | Region=Outra,0.09318181818181819
+Delicassen=Medio | Region=Outra,0.2159090909090909
+Detergents_Paper=Alto,0.3340909090909091
+Detergents_Paper=Alto | Fresh=Baixo,0.16363636363636364
+Detergents_Paper=Alto | Fresh=Baixo | Frozen=Baixo,0.09090909090909091
+Detergents_Paper=Alto | Fresh=Baixo | Frozen=Baixo | Grocery=Alto,0.08181818181818182
+Detergents_Paper=Alto | Fresh=Baixo | Grocery=Alto,0.13863636363636364
+Detergents_Paper=Alto | Fresh=Baixo | Grocery=Alto | Milk=Alto,0.10454545454545454
+Detergents_Paper=Alto | Fresh=Baixo | Grocery=Alto | Region=Outra,0.09545454545454546
+Detergents_Paper=Alto | Fresh=Baixo | Milk=Alto,0.11363636363636363
+Detergents_Paper=Alto | Fresh=Baixo | Region=Outra,0.10909090909090909
+Detergents_Paper=Alto | Fresh=Medio,0.10681818181818181
+Detergents_Paper=Alto | Fresh=Medio | Grocery=Alto,0.08636363636363636
+Detergents_Paper=Alto | Frozen=Baixo,0.14772727272727273
+Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto,0.125
+Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto | Milk=Alto,0.08636363636363636
+Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto | Region=Outra,0.09545454545454546
+Detergents_Paper=Alto | Frozen=Baixo | Milk=Alto,0.09318181818181819
+Detergents_Paper=Alto | Frozen=Baixo | Region=Outra,0.1159090909090909
+Detergents_Paper=Alto | Frozen=Medio,0.12045454545454545
+Detergents_Paper=Alto | Frozen=Medio | Grocery=Alto,0.09772727272727273
+Detergents_Paper=Alto | Frozen=Medio | Grocery=Alto | Milk=Alto,0.08409090909090909
+Detergents_Paper=Alto | Frozen=Medio | Milk=Alto,0.09318181818181819
+Detergents_Paper=Alto | Grocery=Alto,0.27954545454545454
+Detergents_Paper=Alto | Grocery=Alto | Milk=Alto,0.22272727272727272
+Detergents_Paper=Alto | Grocery=Alto | Milk=Alto | Region=Outra,0.16136363636363638
+Detergents_Paper=Alto | Grocery=Alto | Region=Outra,0.20454545454545456
+Detergents_Paper=Alto | Milk=Alto,0.2409090909090909
+Detergents_Paper=Alto | Milk=Alto | Region=Outra,0.175
+Detergents_Paper=Alto | Region=Outra,0.2409090909090909
+Detergents_Paper=Baixo,0.3340909090909091
+Detergents_Paper=Baixo | Fresh=Alto,0.12045454545454545
+Detergents_Paper=Baixo | Fresh=Baixo,0.09318181818181819
+Detergents_Paper=Baixo | Fresh=Medio,0.12045454545454545
+Detergents_Paper=Baixo | Fresh=Medio | Grocery=Baixo,0.08181818181818182
+Detergents_Paper=Baixo | Fresh=Medio | Milk=Baixo,0.08863636363636364
+Detergents_Paper=Baixo | Fresh=Medio | Region=Outra,0.09090909090909091
+Detergents_Paper=Baixo | Frozen=Alto,0.11818181818181818
+Detergents_Paper=Baixo | Frozen=Baixo,0.09545454545454546
+Detergents_Paper=Baixo | Frozen=Medio,0.12045454545454545
+Detergents_Paper=Baixo | Frozen=Medio | Grocery=Baixo,0.09090909090909091
+Detergents_Paper=Baixo | Frozen=Medio | Region=Outra,0.08636363636363636
+Detergents_Paper=Baixo | Grocery=Baixo,0.21818181818181817
+Detergents_Paper=Baixo | Grocery=Baixo | Milk=Baixo,0.15454545454545454
+Detergents_Paper=Baixo | Grocery=Baixo | Milk=Baixo | Region=Outra,0.10909090909090909
+Detergents_Paper=Baixo | Grocery=Baixo | Region=Outra,0.1590909090909091
+Detergents_Paper=Baixo | Grocery=Medio,0.1
+Detergents_Paper=Baixo | Milk=Baixo,0.20454545454545456
+Detergents_Paper=Baixo | Milk=Baixo | Region=Outra,0.13863636363636364
+Detergents_Paper=Baixo | Milk=Medio,0.09772727272727273
+Detergents_Paper=Baixo | Region=Outra,0.23863636363636365
+Detergents_Paper=Medio,0.33181818181818185
+Detergents_Paper=Medio | Fresh=Alto,0.15
+Detergents_Paper=Medio | Fresh=Alto | Frozen=Alto,0.08409090909090909
+Detergents_Paper=Medio | Fresh=Alto | Grocery=Medio,0.08181818181818182
+Detergents_Paper=Medio | Fresh=Alto | Region=Outra,0.1159090909090909
+Detergents_Paper=Medio | Fresh=Medio,0.10454545454545454
+Detergents_Paper=Medio | Frozen=Alto,0.15
+Detergents_Paper=Medio | Frozen=Alto | Grocery=Medio,0.08409090909090909
+Detergents_Paper=Medio | Frozen=Alto | Region=Outra,0.10227272727272728
+Detergents_Paper=Medio | Frozen=Baixo,0.09090909090909091
+Detergents_Paper=Medio | Frozen=Medio,0.09090909090909091
+Detergents_Paper=Medio | Grocery=Baixo,0.11136363636363636
+Detergents_Paper=Medio | Grocery=Baixo | Region=Outra,0.08181818181818182
+Detergents_Paper=Medio | Grocery=Medio,0.18181818181818182
+Detergents_Paper=Medio | Grocery=Medio | Milk=Medio,0.09318181818181819
+Detergents_Paper=Medio | Grocery=Medio | Region=Outra,0.12727272727272726
+Detergents_Paper=Medio | Milk=Baixo,0.1159090909090909
+Detergents_Paper=Medio | Milk=Medio,0.15454545454545454
+Detergents_Paper=Medio | Milk=Medio | Region=Outra,0.11363636363636363
+Detergents_Paper=Medio | Region=Outra,0.23863636363636365
+Fresh=Alto,0.3340909090909091
+Fresh=Alto | Frozen=Alto,0.16363636363636364
+Fresh=Alto | Frozen=Alto | Region=Outra,0.125
+Fresh=Alto | Frozen=Medio,0.1
+Fresh=Alto | Grocery=Alto,0.08863636363636364
+Fresh=Alto | Grocery=Baixo,0.11136363636363636
+Fresh=Alto | Grocery=Medio,0.1340909090909091
+Fresh=Alto | Grocery=Medio | Region=Outra,0.10227272727272728
+Fresh=Alto | Milk=Alto,0.08863636363636364
+Fresh=Alto | Milk=Baixo,0.12045454545454545
+Fresh=Alto | Milk=Baixo | Region=Outra,0.08181818181818182
+Fresh=Alto | Milk=Medio,0.125
+Fresh=Alto | Milk=Medio | Region=Outra,0.09545454545454546
+Fresh=Alto | Region=Outra,0.25227272727272726
+Fresh=Baixo,0.3340909090909091
+Fresh=Baixo | Frozen=Baixo,0.17045454545454544
+Fresh=Baixo | Frozen=Baixo | Grocery=Alto,0.09090909090909091
+Fresh=Baixo | Frozen=Baixo | Region=Outra,0.13636363636363635
+Fresh=Baixo | Frozen=Medio,0.10227272727272728
+Fresh=Baixo | Grocery=Alto,0.14772727272727273
+Fresh=Baixo | Grocery=Alto | Milk=Alto,0.10909090909090909
+Fresh=Baixo | Grocery=Alto | Region=Outra,0.10454545454545454
+Fresh=Baixo | Grocery=Baixo,0.09772727272727273
+Fresh=Baixo | Grocery=Medio,0.08863636363636364
+Fresh=Baixo | Milk=Alto,0.13863636363636364
+Fresh=Baixo | Milk=Alto | Region=Outra,0.09318181818181819
+Fresh=Baixo | Milk=Baixo,0.08636363636363636
+Fresh=Baixo | Milk=Medio,0.10909090909090909
+Fresh=Baixo | Milk=Medio | Region=Outra,0.08409090909090909
+Fresh=Baixo | Region=Outra,0.23636363636363636
+Fresh=Medio,0.33181818181818185
+Fresh=Medio | Frozen=Alto,0.10909090909090909
+Fresh=Medio | Frozen=Baixo,0.09318181818181819
+Fresh=Medio | Frozen=Medio,0.12954545454545455
+Fresh=Medio | Frozen=Medio | Region=Outra,0.09772727272727273
+Fresh=Medio | Grocery=Alto,0.09772727272727273
+Fresh=Medio | Grocery=Alto | Milk=Alto,0.08409090909090909
+Fresh=Medio | Grocery=Baixo,0.125
+Fresh=Medio | Grocery=Baixo | Milk=Baixo,0.08636363636363636
+Fresh=Medio | Grocery=Baixo | Region=Outra,0.09090909090909091
+Fresh=Medio | Grocery=Medio,0.10909090909090909
+Fresh=Medio | Milk=Alto,0.10681818181818181
+Fresh=Medio | Milk=Baixo,0.12727272727272726
+Fresh=Medio | Milk=Baixo | Region=Outra,0.08409090909090909
+Fresh=Medio | Milk=Medio,0.09772727272727273
+Fresh=Medio | Region=Outra,0.22954545454545455
+Frozen=Alto,0.3340909090909091
+Frozen=Alto | Grocery=Alto,0.08409090909090909
+Frozen=Alto | Grocery=Baixo,0.12045454545454545
+Frozen=Alto | Grocery=Baixo | Region=Outra,0.08863636363636364
+Frozen=Alto | Grocery=Medio,0.12954545454545455
+Frozen=Alto | Milk=Alto,0.09545454545454546
+Frozen=Alto | Milk=Baixo,0.12727272727272726
+Frozen=Alto | Milk=Medio,0.11136363636363636
+Frozen=Alto | Milk=Medio | Region=Outra,0.08181818181818182
+Frozen=Alto | Region=Outra,0.2318181818181818
+Frozen=Baixo,0.3340909090909091
+Frozen=Baixo | Grocery=Alto,0.1409090909090909
+Frozen=Baixo | Grocery=Alto | Milk=Alto,0.09772727272727273
+Frozen=Baixo | Grocery=Alto | Region=Outra,0.10909090909090909
+Frozen=Baixo | Grocery=Baixo,0.09318181818181819
+Frozen=Baixo | Grocery=Medio,0.1
+Frozen=Baixo | Milk=Alto,0.12045454545454545
+Frozen=Baixo | Milk=Alto | Region=Outra,0.09090909090909091
+Frozen=Baixo | Milk=Baixo,0.1
+Frozen=Baixo | Milk=Medio,0.11363636363636363
+Frozen=Baixo | Milk=Medio | Region=Outra,0.09090909090909091
+Frozen=Baixo | Region=Outra,0.2590909090909091
+Frozen=Medio,0.33181818181818185
+Frozen=Medio | Grocery=Alto,0.10909090909090909
+Frozen=Medio | Grocery=Alto | Milk=Alto,0.09090909090909091
+Frozen=Medio | Grocery=Baixo,0.12045454545454545
+Frozen=Medio | Grocery=Baixo | Milk=Baixo,0.08636363636363636
+Frozen=Medio | Grocery=Baixo | Region=Outra,0.08181818181818182
+Frozen=Medio | Grocery=Medio,0.10227272727272728
+Frozen=Medio | Milk=Alto,0.11818181818181818
+Frozen=Medio | Milk=Alto | Region=Outra,0.08181818181818182
+Frozen=Medio | Milk=Baixo,0.10681818181818181
+Frozen=Medio | Milk=Medio,0.10681818181818181
+Frozen=Medio | Region=Outra,0.22727272727272727
+Grocery=Alto,0.3340909090909091
+Grocery=Alto | Milk=Alto,0.25681818181818183
+Grocery=Alto | Milk=Alto | Region=Outra,0.18636363636363637
+Grocery=Alto | Region=Outra,0.24545454545454545
+Grocery=Baixo,0.3340909090909091
+Grocery=Baixo | Milk=Baixo,0.22045454545454546
+Grocery=Baixo | Milk=Baixo | Region=Outra,0.15681818181818183
+Grocery=Baixo | Milk=Medio,0.10227272727272728
+Grocery=Baixo | Region=Outra,0.2409090909090909
+Grocery=Medio,0.33181818181818185
+Grocery=Medio | Milk=Baixo,0.10681818181818181
+Grocery=Medio | Milk=Medio,0.1590909090909091
+Grocery=Medio | Milk=Medio | Region=Outra,0.12045454545454545
+Grocery=Medio | Region=Outra,0.2318181818181818
+Milk=Alto,0.3340909090909091
+Milk=Alto | Region=Outra,0.24545454545454545
+Milk=Baixo,0.3340909090909091
+Milk=Baixo | Region=Outra,0.225
+Milk=Medio,0.33181818181818185
+Milk=Medio | Region=Outra,0.24772727272727274
+Region=Lisboa,0.175
+Region=Outra,0.7181818181818181
+Region=Porto,0.10681818181818181

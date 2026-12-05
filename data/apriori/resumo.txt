@@ -1,0 +1,328 @@
+RESUMO APRIORI
+min_confidence = 0.6 | min_lift = 1.2 | max_len = None | uma regra por itemset no ranking = True
+
+LEGENDA: support = fração de clientes com antecedente+consequente; confidence = P(consequente | antecedente);
+lift = confiança / suporte do consequente (1 = acaso); leverage = suporte observado - esperado; conviction = quão errada a regra seria se fosse acaso.
+
+VISÃO GERAL
+ faixas  min_support  n_itemsets  n_regras  tempo_s
+      2         0.10         721      2730   0.0150
+      2         0.15         383      1204   0.0164
+      2         0.20         205       524   0.0214
+      2         0.30          67       123   0.0035
+      3         0.04        1340      2367   0.0246
+      3         0.06         742      1206   0.0153
+      3         0.08         447       636   0.0061
+      3         0.10         293       356   0.0055
+
+====================================================================================================
+RODADA: 2 faixas | min_support = 0.1 | 721 itemsets | 2730 regras
+====================================================================================================
+TOP 20 REGRAS (ordem: lift, confiança, suporte)
+                                                                   antecedents                                                          consequents  antecedent support  consequent support  support  confidence   lift  leverage  conviction
+                                              Channel=Retail | Delicassen=Alto      Detergents_Paper=Alto | Grocery=Alto | Milk=Alto | Region=Outra              0.2000              0.2682   0.1477      0.7386 2.7542    0.0941      2.8000
+                                Channel=Retail | Delicassen=Alto | Fresh=Baixo                     Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.1091              0.3614   0.1068      0.9792 2.7096    0.0674     30.6545
+         Delicassen=Alto | Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto                                           Channel=Retail | Milk=Alto              0.1409              0.2955   0.1114      0.7903 2.6749    0.0697      3.3601
+                                       Frozen=Alto | Milk=Baixo | Region=Outra Channel=Horeca | Detergents_Paper=Baixo | Fresh=Alto | Grocery=Baixo              0.1773              0.2273   0.1068      0.6026 2.6513    0.0665      1.9443
+                                              Channel=Retail | Delicassen=Alto                     Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.2000              0.3614   0.1909      0.9545 2.6415    0.1186     14.0500
+                                                  Channel=Retail | Frozen=Alto                     Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.1159              0.3614   0.1091      0.9412 2.6045    0.0672     10.8568
+                                       Frozen=Alto | Milk=Baixo | Region=Outra                  Detergents_Paper=Baixo | Fresh=Alto | Grocery=Baixo              0.1773              0.2318   0.1068      0.6026 2.5993    0.0657      1.9328
+                                              Channel=Retail | Delicassen=Alto                     Detergents_Paper=Alto | Milk=Alto | Region=Outra              0.2000              0.2886   0.1500      0.7500 2.5984    0.0923      2.8455
+               Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto | Milk=Alto                                                       Channel=Retail              0.2091              0.3227   0.1750      0.8370 2.5934    0.1075      4.1539
+            Delicassen=Alto | Detergents_Paper=Alto | Frozen=Baixo | Milk=Alto                                                       Channel=Retail              0.1364              0.3227   0.1136      0.8333 2.5822    0.0696      4.0636
+                                   Channel=Retail | Fresh=Baixo | Region=Outra                     Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.1341              0.3614   0.1250      0.9322 2.5797    0.0765      9.4199
+Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto | Milk=Alto | Region=Outra                                                       Channel=Retail              0.1477              0.3227   0.1227      0.8308 2.5742    0.0751      4.0021
+                                                  Channel=Retail | Fresh=Baixo                     Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.1955              0.3614   0.1795      0.9186 2.5421    0.1089      7.8461
+               Detergents_Paper=Alto | Frozen=Baixo | Milk=Alto | Region=Outra                                                       Channel=Retail              0.1568              0.3227   0.1273      0.8116 2.5148    0.0767      3.5948
+                                                  Channel=Retail | Fresh=Baixo                  Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto              0.1955              0.2500   0.1227      0.6279 2.5116    0.0739      2.0156
+                                Channel=Retail | Delicassen=Alto | Fresh=Baixo                                    Detergents_Paper=Alto | Milk=Alto              0.1091              0.3909   0.1068      0.9792 2.5048    0.0642     29.2364
+                              Detergents_Paper=Alto | Frozen=Baixo | Milk=Alto                                                       Channel=Retail              0.2227              0.3227   0.1795      0.8061 2.4978    0.1077      3.4933
+                                              Channel=Retail | Delicassen=Alto                                    Detergents_Paper=Alto | Milk=Alto              0.2000              0.3909   0.1932      0.9659 2.4709    0.1150     17.8667
+          Delicassen=Alto | Detergents_Paper=Alto | Fresh=Baixo | Grocery=Alto                                                       Channel=Retail              0.1341              0.3227   0.1068      0.7966 2.4684    0.0635      3.3299
+                                   Channel=Retail | Fresh=Baixo | Frozen=Baixo                     Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.1250              0.3614   0.1114      0.8909 2.4654    0.0662      5.8542
+
+TOP 10 ITEMSETS MAIS FREQUENTES (tamanho >= 2)
+                                                itemset  support
+                         Channel=Horeca | Grocery=Baixo   0.4909
+                Channel=Horeca | Detergents_Paper=Baixo   0.4864
+                          Channel=Horeca | Region=Outra   0.4795
+                            Channel=Horeca | Milk=Baixo   0.4727
+                               Grocery=Alto | Milk=Alto   0.4182
+                             Grocery=Baixo | Milk=Baixo   0.4182
+            Channel=Horeca | Grocery=Baixo | Milk=Baixo   0.4136
+                   Detergents_Paper=Alto | Grocery=Alto   0.4114
+                 Detergents_Paper=Baixo | Grocery=Baixo   0.4114
+Channel=Horeca | Detergents_Paper=Baixo | Grocery=Baixo   0.4068
+
+====================================================================================================
+RODADA: 2 faixas | min_support = 0.15 | 383 itemsets | 1204 regras
+====================================================================================================
+TOP 20 REGRAS (ordem: lift, confiança, suporte)
+                                                      antecedents                                      consequents  antecedent support  consequent support  support  confidence   lift  leverage  conviction
+                                 Channel=Retail | Delicassen=Alto Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.2000              0.3614   0.1909      0.9545 2.6415    0.1186     14.0500
+                                 Channel=Retail | Delicassen=Alto Detergents_Paper=Alto | Milk=Alto | Region=Outra              0.2000              0.2886   0.1500      0.7500 2.5984    0.0923      2.8455
+  Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto | Milk=Alto                                   Channel=Retail              0.2091              0.3227   0.1750      0.8370 2.5934    0.1075      4.1539
+                                     Channel=Retail | Fresh=Baixo Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.1955              0.3614   0.1795      0.9186 2.5421    0.1089      7.8461
+                 Detergents_Paper=Alto | Frozen=Baixo | Milk=Alto                                   Channel=Retail              0.2227              0.3227   0.1795      0.8061 2.4978    0.1077      3.4933
+                                 Channel=Retail | Delicassen=Alto                Detergents_Paper=Alto | Milk=Alto              0.2000              0.3909   0.1932      0.9659 2.4709    0.1150     17.8667
+Channel=Horeca | Detergents_Paper=Baixo | Fresh=Alto | Milk=Baixo                      Frozen=Alto | Grocery=Baixo              0.2205              0.2818   0.1523      0.6907 2.4509    0.0901      2.3221
+                 Detergents_Paper=Baixo | Fresh=Alto | Milk=Baixo                      Frozen=Alto | Grocery=Baixo              0.2250              0.2818   0.1545      0.6869 2.4373    0.0911      2.2935
+                                                   Channel=Retail Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.3227              0.3614   0.2841      0.8803 2.4360    0.1675      5.3345
+                                    Channel=Retail | Region=Outra Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.2386              0.3614   0.2091      0.8762 2.4247    0.1229      5.1582
+              Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto                                   Channel=Retail              0.2500              0.3227   0.1955      0.7818 2.4225    0.1148      3.1042
+                           Fresh=Baixo | Grocery=Alto | Milk=Alto                                   Channel=Retail              0.2341              0.3227   0.1818      0.7767 2.4067    0.1063      3.0330
+                                 Channel=Retail | Delicassen=Alto          Grocery=Alto | Milk=Alto | Region=Outra              0.2000              0.3136   0.1500      0.7500 2.3913    0.0873      2.7455
+               Detergents_Paper=Alto | Fresh=Baixo | Grocery=Alto                                   Channel=Retail              0.2477              0.3227   0.1909      0.7706 2.3879    0.1110      2.9529
+                          Frozen=Baixo | Grocery=Alto | Milk=Alto                                   Channel=Retail              0.2341              0.3227   0.1795      0.7670 2.3766    0.1040      2.9066
+                  Detergents_Paper=Alto | Fresh=Baixo | Milk=Alto                                   Channel=Retail              0.2364              0.3227   0.1795      0.7596 2.3537    0.1033      2.8175
+                                 Channel=Retail | Delicassen=Alto             Detergents_Paper=Alto | Grocery=Alto              0.2000              0.4114   0.1909      0.9545 2.3204    0.1086     12.9500
+                                 Channel=Retail | Delicassen=Alto                         Grocery=Alto | Milk=Alto              0.2000              0.4182   0.1932      0.9659 2.3098    0.1095     17.0667
+              Detergents_Paper=Alto | Grocery=Alto | Region=Outra                                   Channel=Retail              0.3023              0.3227   0.2250      0.7444 2.3065    0.1274      2.6493
+                                                   Channel=Retail             Detergents_Paper=Alto | Grocery=Alto              0.3227              0.4114   0.3045      0.9437 2.2940    0.1718     10.4483
+
+TOP 10 ITEMSETS MAIS FREQUENTES (tamanho >= 2)
+                                                itemset  support
+                         Channel=Horeca | Grocery=Baixo   0.4909
+                Channel=Horeca | Detergents_Paper=Baixo   0.4864
+                          Channel=Horeca | Region=Outra   0.4795
+                            Channel=Horeca | Milk=Baixo   0.4727
+                             Grocery=Baixo | Milk=Baixo   0.4182
+                               Grocery=Alto | Milk=Alto   0.4182
+            Channel=Horeca | Grocery=Baixo | Milk=Baixo   0.4136
+                   Detergents_Paper=Alto | Grocery=Alto   0.4114
+                 Detergents_Paper=Baixo | Grocery=Baixo   0.4114
+Channel=Horeca | Detergents_Paper=Baixo | Grocery=Baixo   0.4068
+
+====================================================================================================
+RODADA: 2 faixas | min_support = 0.2 | 205 itemsets | 524 regras
+====================================================================================================
+TOP 20 REGRAS (ordem: lift, confiança, suporte)
+                                               antecedents                                          consequents  antecedent support  consequent support  support  confidence   lift  leverage  conviction
+                                            Channel=Retail     Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.3227              0.3614   0.2841      0.8803 2.4360    0.1675      5.3345
+                             Channel=Retail | Region=Outra     Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.2386              0.3614   0.2091      0.8762 2.4247    0.1229      5.1582
+       Detergents_Paper=Alto | Grocery=Alto | Region=Outra                                       Channel=Retail              0.3023              0.3227   0.2250      0.7444 2.3065    0.1274      2.6493
+                                            Channel=Retail                 Detergents_Paper=Alto | Grocery=Alto              0.3227              0.4114   0.3045      0.9437 2.2940    0.1718     10.4483
+          Detergents_Paper=Alto | Milk=Alto | Region=Outra                                       Channel=Retail              0.2886              0.3227   0.2136      0.7402 2.2934    0.1205      2.6065
+                                            Channel=Retail                    Detergents_Paper=Alto | Milk=Alto              0.3227              0.3909   0.2886      0.8944 2.2879    0.1625      5.7661
+                               Frozen=Baixo | Grocery=Alto                                       Channel=Retail              0.2818              0.3227   0.2000      0.7097 2.1990    0.1090      2.3328
+                             Channel=Retail | Region=Outra                             Grocery=Alto | Milk=Alto              0.2386              0.4182   0.2159      0.9048 2.1636    0.1161      6.1091
+                                            Channel=Retail                             Grocery=Alto | Milk=Alto              0.3227              0.4182   0.2909      0.9014 2.1555    0.1560      5.9013
+                                Fresh=Baixo | Grocery=Alto                    Detergents_Paper=Alto | Milk=Alto              0.2750              0.3909   0.2227      0.8099 2.0719    0.1152      3.2043
+                      Detergents_Paper=Alto | Frozen=Baixo                                       Channel=Retail              0.3000              0.3227   0.2000      0.6667 2.0657    0.1032      2.0318
+                               Frozen=Alto | Grocery=Baixo Channel=Horeca | Detergents_Paper=Baixo | Milk=Baixo              0.2818              0.3841   0.2182      0.7742 2.0157    0.1099      2.7276
+                                            Channel=Retail                          Grocery=Alto | Region=Outra              0.3227              0.3568   0.2318      0.7183 2.0131    0.1167      2.2833
+                               Frozen=Alto | Grocery=Baixo                  Detergents_Paper=Baixo | Milk=Baixo              0.2818              0.3909   0.2205      0.7823 2.0011    0.1103      2.7973
+                   Delicassen=Alto | Detergents_Paper=Alto                             Grocery=Alto | Milk=Alto              0.2909              0.4182   0.2409      0.8281 1.9803    0.1193      3.3851
+               Channel=Horeca | Fresh=Alto | Grocery=Baixo                  Detergents_Paper=Baixo | Milk=Baixo              0.2659              0.3909   0.2045      0.7692 1.9678    0.1006      2.6394
+        Detergents_Paper=Baixo | Milk=Baixo | Region=Outra                       Channel=Horeca | Grocery=Baixo              0.2659              0.4909   0.2545      0.9573 1.9500    0.1240     11.9127
+                                Fresh=Alto | Grocery=Baixo                  Detergents_Paper=Baixo | Milk=Baixo              0.2750              0.3909   0.2091      0.7603 1.9450    0.1016      2.5414
+                                            Channel=Retail                                         Grocery=Alto              0.3227              0.5000   0.3136      0.9718 1.9437    0.1523     17.7500
+Channel=Horeca | Delicassen=Baixo | Detergents_Paper=Baixo                           Grocery=Baixo | Milk=Baixo              0.2841              0.4182   0.2295      0.8080 1.9322    0.1107      3.0303
+
+TOP 10 ITEMSETS MAIS FREQUENTES (tamanho >= 2)
+                                                itemset  support
+                         Channel=Horeca | Grocery=Baixo   0.4909
+                Channel=Horeca | Detergents_Paper=Baixo   0.4864
+                          Channel=Horeca | Region=Outra   0.4795
+                            Channel=Horeca | Milk=Baixo   0.4727
+                               Grocery=Alto | Milk=Alto   0.4182
+                             Grocery=Baixo | Milk=Baixo   0.4182
+            Channel=Horeca | Grocery=Baixo | Milk=Baixo   0.4136
+                 Detergents_Paper=Baixo | Grocery=Baixo   0.4114
+                   Detergents_Paper=Alto | Grocery=Alto   0.4114
+Channel=Horeca | Detergents_Paper=Baixo | Grocery=Baixo   0.4068
+
+====================================================================================================
+RODADA: 2 faixas | min_support = 0.3 | 67 itemsets | 123 regras
+====================================================================================================
+TOP 20 REGRAS (ordem: lift, confiança, suporte)
+                               antecedents                          consequents  antecedent support  consequent support  support  confidence   lift  leverage  conviction
+                            Channel=Retail Detergents_Paper=Alto | Grocery=Alto              0.3227              0.4114   0.3045      0.9437 2.2940    0.1718     10.4483
+                            Channel=Retail                         Grocery=Alto              0.3227              0.5000   0.3136      0.9718 1.9437    0.1523     17.7500
+                            Channel=Retail                Detergents_Paper=Alto              0.3227              0.5000   0.3091      0.9577 1.9155    0.1477     11.8333
+         Detergents_Paper=Alto | Milk=Alto                         Grocery=Alto              0.3909              0.5000   0.3614      0.9244 1.8488    0.1659      6.6154
+       Detergents_Paper=Baixo | Milk=Baixo       Channel=Horeca | Grocery=Baixo              0.3909              0.4909   0.3545      0.9070 1.8475    0.1626      5.4727
+       Detergents_Paper=Baixo | Milk=Baixo                        Grocery=Baixo              0.3909              0.5000   0.3591      0.9186 1.8372    0.1636      6.1429
+Channel=Horeca | Milk=Baixo | Region=Outra                        Grocery=Baixo              0.3295              0.5000   0.3023      0.9172 1.8345    0.1375      6.0417
+               Grocery=Alto | Region=Outra                            Milk=Alto              0.3568              0.5000   0.3136      0.8790 1.7580    0.1352      4.1316
+                 Milk=Baixo | Region=Outra                        Grocery=Baixo              0.3477              0.5000   0.3045      0.8758 1.7516    0.1307      4.0263
+               Channel=Horeca | Milk=Baixo                        Grocery=Baixo              0.4727              0.5000   0.4136      0.8750 1.7500    0.1773      4.0000
+               Grocery=Alto | Region=Outra                Detergents_Paper=Alto              0.3568              0.5000   0.3023      0.8471 1.6943    0.1239      3.2708
+   Channel=Horeca | Detergents_Paper=Baixo                        Grocery=Baixo              0.4864              0.5000   0.4068      0.8364 1.6729    0.1636      3.0571
+                              Grocery=Alto                            Milk=Alto              0.5000              0.5000   0.4182      0.8364 1.6727    0.1682      3.0556
+                                Milk=Baixo                        Grocery=Baixo              0.5000              0.5000   0.4182      0.8364 1.6727    0.1682      3.0556
+         Channel=Horeca | Delicassen=Baixo                        Grocery=Baixo              0.3773              0.5000   0.3114      0.8253 1.6506    0.1227      2.8621
+                              Grocery=Alto                Detergents_Paper=Alto              0.5000              0.5000   0.4114      0.8227 1.6455    0.1614      2.8205
+                    Detergents_Paper=Baixo                        Grocery=Baixo              0.5000              0.5000   0.4114      0.8227 1.6455    0.1614      2.8205
+               Channel=Horeca | Milk=Baixo               Detergents_Paper=Baixo              0.4727              0.5000   0.3841      0.8125 1.6250    0.1477      2.6667
+                     Detergents_Paper=Alto                            Milk=Alto              0.5000              0.5000   0.3909      0.7818 1.5636    0.1409      2.2917
+                                Milk=Baixo               Detergents_Paper=Baixo              0.5000              0.5000   0.3909      0.7818 1.5636    0.1409      2.2917
+
+TOP 10 ITEMSETS MAIS FREQUENTES (tamanho >= 2)
+                                                itemset  support
+                         Channel=Horeca | Grocery=Baixo   0.4909
+                Channel=Horeca | Detergents_Paper=Baixo   0.4864
+                          Channel=Horeca | Region=Outra   0.4795
+                            Channel=Horeca | Milk=Baixo   0.4727
+                               Grocery=Alto | Milk=Alto   0.4182
+                             Grocery=Baixo | Milk=Baixo   0.4182
+            Channel=Horeca | Grocery=Baixo | Milk=Baixo   0.4136
+                   Detergents_Paper=Alto | Grocery=Alto   0.4114
+                 Detergents_Paper=Baixo | Grocery=Baixo   0.4114
+Channel=Horeca | Detergents_Paper=Baixo | Grocery=Baixo   0.4068
+
+====================================================================================================
+RODADA: 3 faixas | min_support = 0.04 | 1340 itemsets | 2367 regras
+====================================================================================================
+TOP 20 REGRAS (ordem: lift, confiança, suporte)
+                                                       antecedents                                      consequents  antecedent support  consequent support  support  confidence   lift  leverage  conviction
+   Detergents_Paper=Alto | Frozen=Baixo | Grocery=Alto | Milk=Alto                     Channel=Retail | Fresh=Baixo              0.0864              0.1409   0.0523      0.6053 4.2954    0.0401      2.1764
+                      Channel=Retail | Frozen=Baixo | Grocery=Alto              Detergents_Paper=Alto | Fresh=Baixo              0.1136              0.1636   0.0727      0.6400 3.9111    0.0541      2.3232
+                                Detergents_Paper=Alto | Fresh=Alto                   Delicassen=Alto | Grocery=Alto              0.0636              0.1659   0.0409      0.6429 3.8748    0.0304      2.3355
+                       Channel=Retail | Frozen=Alto | Grocery=Alto                Detergents_Paper=Alto | Milk=Alto              0.0500              0.2409   0.0455      0.9091 3.7736    0.0334      8.3500
+Detergents_Paper=Alto | Frozen=Medio | Grocery=Alto | Region=Outra                       Channel=Retail | Milk=Alto              0.0614              0.2409   0.0545      0.8889 3.6897    0.0398      6.8318
+                    Detergents_Paper=Alto | Fresh=Alto | Milk=Alto                      Grocery=Alto | Region=Outra              0.0477              0.2455   0.0432      0.9048 3.6861    0.0315      7.9227
+        Channel=Retail | Fresh=Medio | Grocery=Alto | Region=Outra                Detergents_Paper=Alto | Milk=Alto              0.0568              0.2409   0.0500      0.8800 3.6528    0.0363      6.3258
+   Channel=Retail | Delicassen=Medio | Grocery=Alto | Region=Outra                Detergents_Paper=Alto | Milk=Alto              0.0500              0.2409   0.0432      0.8636 3.5849    0.0311      5.5667
+                       Channel=Retail | Fresh=Medio | Grocery=Alto                Detergents_Paper=Alto | Milk=Alto              0.0795              0.2409   0.0682      0.8571 3.5580    0.0490      5.3136
+                   Channel=Retail | Delicassen=Medio | Fresh=Baixo                Detergents_Paper=Alto | Milk=Alto              0.0477              0.2409   0.0409      0.8571 3.5580    0.0294      5.3136
+                    Channel=Retail | Delicassen=Alto | Fresh=Baixo Detergents_Paper=Alto | Grocery=Alto | Milk=Alto              0.0545              0.2227   0.0432      0.7917 3.5544    0.0310      3.7309
+                  Channel=Retail | Delicassen=Medio | Grocery=Alto                Detergents_Paper=Alto | Milk=Alto              0.0773              0.2409   0.0659      0.8529 3.5405    0.0473      5.1618
+             Delicassen=Alto | Detergents_Paper=Alto | Fresh=Baixo                    Channel=Retail | Grocery=Alto              0.0568              0.2614   0.0523      0.9200 3.5200    0.0374      9.2330
+                               Detergents_Paper=Alto | Frozen=Alto          Grocery=Alto | Milk=Alto | Region=Outra              0.0659              0.1864   0.0432      0.6552 3.5156    0.0309      2.3595
+                                Detergents_Paper=Alto | Fresh=Alto     Channel=Retail | Grocery=Alto | Region=Outra              0.0636              0.1932   0.0432      0.6786 3.5126    0.0309      2.5101
+                           Channel=Retail | Fresh=Alto | Milk=Alto                      Grocery=Alto | Region=Outra              0.0477              0.2455   0.0409      0.8571 3.4921    0.0292      5.2818
+                   Channel=Retail | Delicassen=Alto | Grocery=Alto Detergents_Paper=Alto | Milk=Alto | Region=Outra              0.1227              0.1750   0.0750      0.6111 3.4921    0.0535      2.1214
+                        Frozen=Medio | Grocery=Alto | Region=Outra                       Channel=Retail | Milk=Alto              0.0705              0.2409   0.0591      0.8387 3.4814    0.0421      4.7064
+                   Channel=Retail | Delicassen=Alto | Grocery=Alto                Detergents_Paper=Alto | Milk=Alto              0.1227              0.2409   0.1023      0.8333 3.4591    0.0727      4.5545
+                    Channel=Retail | Delicassen=Alto | Fresh=Baixo                Detergents_Paper=Alto | Milk=Alto              0.0545              0.2409   0.0455      0.8333 3.4591    0.0323      4.5545
+
+TOP 10 ITEMSETS MAIS FREQUENTES (tamanho >= 2)
+                                itemset  support
+          Channel=Horeca | Region=Outra   0.4795
+         Channel=Horeca | Grocery=Baixo   0.3341
+Channel=Horeca | Detergents_Paper=Baixo   0.3318
+            Channel=Horeca | Milk=Baixo   0.3250
+Channel=Horeca | Detergents_Paper=Medio   0.2932
+ Channel=Retail | Detergents_Paper=Alto   0.2818
+   Detergents_Paper=Alto | Grocery=Alto   0.2795
+         Channel=Horeca | Grocery=Medio   0.2705
+           Channel=Horeca | Frozen=Alto   0.2705
+          Channel=Retail | Grocery=Alto   0.2614
+
+====================================================================================================
+RODADA: 3 faixas | min_support = 0.06 | 742 itemsets | 1206 regras
+====================================================================================================
+TOP 20 REGRAS (ordem: lift, confiança, suporte)
+                                                    antecedents                                      consequents  antecedent support  consequent support  support  confidence   lift  leverage  conviction
+                   Channel=Retail | Frozen=Baixo | Grocery=Alto              Detergents_Paper=Alto | Fresh=Baixo              0.1136              0.1636   0.0727      0.6400 3.9111    0.0541      2.3232
+                    Channel=Retail | Fresh=Medio | Grocery=Alto                Detergents_Paper=Alto | Milk=Alto              0.0795              0.2409   0.0682      0.8571 3.5580    0.0490      5.3136
+               Channel=Retail | Delicassen=Medio | Grocery=Alto                Detergents_Paper=Alto | Milk=Alto              0.0773              0.2409   0.0659      0.8529 3.5405    0.0473      5.1618
+                Channel=Retail | Delicassen=Alto | Grocery=Alto Detergents_Paper=Alto | Milk=Alto | Region=Outra              0.1227              0.1750   0.0750      0.6111 3.4921    0.0535      2.1214
+                Channel=Retail | Delicassen=Alto | Grocery=Alto                Detergents_Paper=Alto | Milk=Alto              0.1227              0.2409   0.1023      0.8333 3.4591    0.0727      4.5545
+Detergents_Paper=Alto | Frozen=Baixo | Milk=Alto | Region=Outra                    Channel=Retail | Grocery=Alto              0.0682              0.2614   0.0614      0.9000 3.4435    0.0435      7.3864
+            Detergents_Paper=Alto | Frozen=Medio | Region=Outra                       Channel=Retail | Milk=Alto              0.0750              0.2409   0.0614      0.8182 3.3962    0.0433      4.1750
+            Detergents_Paper=Alto | Frozen=Medio | Grocery=Alto                       Channel=Retail | Milk=Alto              0.0977              0.2409   0.0795      0.8140 3.3787    0.0560      4.0801
+               Detergents_Paper=Alto | Frozen=Baixo | Milk=Alto                    Channel=Retail | Grocery=Alto              0.0932              0.2614   0.0818      0.8780 3.3595    0.0575      6.0568
+                              Channel=Retail | Delicassen=Medio                Detergents_Paper=Alto | Milk=Alto              0.0932              0.2409   0.0750      0.8049 3.3410    0.0526      3.8903
+               Detergents_Paper=Alto | Milk=Alto | Region=Outra                    Channel=Retail | Grocery=Alto              0.1750              0.2614   0.1523      0.8701 3.3292    0.1065      5.6875
+                Detergents_Paper=Alto | Fresh=Baixo | Milk=Alto                    Channel=Retail | Grocery=Alto              0.1136              0.2614   0.0977      0.8600 3.2904    0.0680      5.2760
+                              Detergents_Paper=Alto | Milk=Alto                    Channel=Retail | Grocery=Alto              0.2409              0.2614   0.2068      0.8585 3.2847    0.1439      5.2197
+                        Delicassen=Alto | Detergents_Paper=Alto     Channel=Retail | Grocery=Alto | Region=Outra              0.1409              0.1932   0.0886      0.6290 3.2562    0.0614      2.1749
+ Detergents_Paper=Alto | Fresh=Baixo | Milk=Alto | Region=Outra                    Channel=Retail | Grocery=Alto              0.0750              0.2614   0.0636      0.8485 3.2464    0.0440      4.8750
+                        Delicassen=Alto | Detergents_Paper=Alto                       Channel=Retail | Milk=Alto              0.1409              0.2409   0.1091      0.7742 3.2136    0.0751      3.3617
+                        Delicassen=Alto | Detergents_Paper=Alto                    Channel=Retail | Grocery=Alto              0.1409              0.2614   0.1182      0.8387 3.2090    0.0814      4.5795
+                                    Frozen=Medio | Grocery=Alto                       Channel=Retail | Milk=Alto              0.1091              0.2409   0.0841      0.7708 3.1997    0.0578      3.3124
+                                    Frozen=Medio | Grocery=Alto                Detergents_Paper=Alto | Milk=Alto              0.1091              0.2409   0.0841      0.7708 3.1997    0.0578      3.3124
+                                   Channel=Retail | Fresh=Baixo             Detergents_Paper=Alto | Grocery=Alto              0.1409              0.2795   0.1250      0.8871 3.1734    0.0856      6.3812
+
+TOP 10 ITEMSETS MAIS FREQUENTES (tamanho >= 2)
+                                itemset  support
+          Channel=Horeca | Region=Outra   0.4795
+         Channel=Horeca | Grocery=Baixo   0.3341
+Channel=Horeca | Detergents_Paper=Baixo   0.3318
+            Channel=Horeca | Milk=Baixo   0.3250
+Channel=Horeca | Detergents_Paper=Medio   0.2932
+ Channel=Retail | Detergents_Paper=Alto   0.2818
+   Detergents_Paper=Alto | Grocery=Alto   0.2795
+           Channel=Horeca | Frozen=Alto   0.2705
+         Channel=Horeca | Grocery=Medio   0.2705
+          Channel=Retail | Grocery=Alto   0.2614
+
+====================================================================================================
+RODADA: 3 faixas | min_support = 0.08 | 447 itemsets | 636 regras
+====================================================================================================
+TOP 20 REGRAS (ordem: lift, confiança, suporte)
+                                               antecedents                                  consequents  antecedent support  consequent support  support  confidence   lift  leverage  conviction
+           Channel=Retail | Delicassen=Alto | Grocery=Alto            Detergents_Paper=Alto | Milk=Alto              0.1227              0.2409   0.1023      0.8333 3.4591    0.0727      4.5545
+          Detergents_Paper=Alto | Frozen=Baixo | Milk=Alto                Channel=Retail | Grocery=Alto              0.0932              0.2614   0.0818      0.8780 3.3595    0.0575      6.0568
+          Detergents_Paper=Alto | Milk=Alto | Region=Outra                Channel=Retail | Grocery=Alto              0.1750              0.2614   0.1523      0.8701 3.3292    0.1065      5.6875
+           Detergents_Paper=Alto | Fresh=Baixo | Milk=Alto                Channel=Retail | Grocery=Alto              0.1136              0.2614   0.0977      0.8600 3.2904    0.0680      5.2760
+                         Detergents_Paper=Alto | Milk=Alto                Channel=Retail | Grocery=Alto              0.2409              0.2614   0.2068      0.8585 3.2847    0.1439      5.2197
+                   Delicassen=Alto | Detergents_Paper=Alto Channel=Retail | Grocery=Alto | Region=Outra              0.1409              0.1932   0.0886      0.6290 3.2562    0.0614      2.1749
+                   Delicassen=Alto | Detergents_Paper=Alto                   Channel=Retail | Milk=Alto              0.1409              0.2409   0.1091      0.7742 3.2136    0.0751      3.3617
+                   Delicassen=Alto | Detergents_Paper=Alto                Channel=Retail | Grocery=Alto              0.1409              0.2614   0.1182      0.8387 3.2090    0.0814      4.5795
+                               Frozen=Medio | Grocery=Alto                   Channel=Retail | Milk=Alto              0.1091              0.2409   0.0841      0.7708 3.1997    0.0578      3.3124
+                               Frozen=Medio | Grocery=Alto            Detergents_Paper=Alto | Milk=Alto              0.1091              0.2409   0.0841      0.7708 3.1997    0.0578      3.3124
+                              Channel=Retail | Fresh=Baixo         Detergents_Paper=Alto | Grocery=Alto              0.1409              0.2795   0.1250      0.8871 3.1734    0.0856      6.3812
+               Channel=Retail | Fresh=Baixo | Region=Outra         Detergents_Paper=Alto | Grocery=Alto              0.0955              0.2795   0.0841      0.8810 3.1514    0.0574      6.0518
+                 Delicassen=Baixo | Detergents_Paper=Baixo                   Grocery=Baixo | Milk=Baixo              0.1227              0.2205   0.0841      0.6852 3.1081    0.0570      2.4762
+Channel=Horeca | Delicassen=Baixo | Detergents_Paper=Baixo                   Grocery=Baixo | Milk=Baixo              0.1227              0.2205   0.0841      0.6852 3.1081    0.0570      2.4762
+                              Channel=Retail | Fresh=Baixo            Detergents_Paper=Alto | Milk=Alto              0.1409              0.2409   0.1045      0.7419 3.0797    0.0706      2.9415
+                   Delicassen=Alto | Detergents_Paper=Alto                     Grocery=Alto | Milk=Alto              0.1409              0.2568   0.1114      0.7903 3.0774    0.0752      3.5444
+                               Frozen=Medio | Grocery=Alto       Channel=Retail | Detergents_Paper=Alto              0.1091              0.2818   0.0932      0.8542 3.0309    0.0624      4.9247
+                      Detergents_Paper=Alto | Frozen=Medio                   Channel=Retail | Milk=Alto              0.1205              0.2409   0.0864      0.7170 2.9761    0.0573      2.6821
+          Detergents_Paper=Alto | Frozen=Baixo | Milk=Alto                               Channel=Retail              0.0932              0.3227   0.0886      0.9512 2.9474    0.0586     13.8841
+          Detergents_Paper=Alto | Milk=Alto | Region=Outra                               Channel=Retail              0.1750              0.3227   0.1659      0.9481 2.9376    0.1094     13.0375
+
+TOP 10 ITEMSETS MAIS FREQUENTES (tamanho >= 2)
+                                itemset  support
+          Channel=Horeca | Region=Outra   0.4795
+         Channel=Horeca | Grocery=Baixo   0.3341
+Channel=Horeca | Detergents_Paper=Baixo   0.3318
+            Channel=Horeca | Milk=Baixo   0.3250
+Channel=Horeca | Detergents_Paper=Medio   0.2932
+ Channel=Retail | Detergents_Paper=Alto   0.2818
+   Detergents_Paper=Alto | Grocery=Alto   0.2795
+           Channel=Horeca | Frozen=Alto   0.2705
+         Channel=Horeca | Grocery=Medio   0.2705
+          Channel=Retail | Grocery=Alto   0.2614
+
+====================================================================================================
+RODADA: 3 faixas | min_support = 0.1 | 293 itemsets | 356 regras
+====================================================================================================
+TOP 20 REGRAS (ordem: lift, confiança, suporte)
+                                     antecedents                          consequents  antecedent support  consequent support  support  confidence   lift  leverage  conviction
+ Channel=Retail | Delicassen=Alto | Grocery=Alto    Detergents_Paper=Alto | Milk=Alto              0.1227              0.2409   0.1023      0.8333 3.4591    0.0727      4.5545
+Detergents_Paper=Alto | Milk=Alto | Region=Outra        Channel=Retail | Grocery=Alto              0.1750              0.2614   0.1523      0.8701 3.3292    0.1065      5.6875
+               Detergents_Paper=Alto | Milk=Alto        Channel=Retail | Grocery=Alto              0.2409              0.2614   0.2068      0.8585 3.2847    0.1439      5.2197
+         Delicassen=Alto | Detergents_Paper=Alto           Channel=Retail | Milk=Alto              0.1409              0.2409   0.1091      0.7742 3.2136    0.0751      3.3617
+         Delicassen=Alto | Detergents_Paper=Alto        Channel=Retail | Grocery=Alto              0.1409              0.2614   0.1182      0.8387 3.2090    0.0814      4.5795
+                    Channel=Retail | Fresh=Baixo Detergents_Paper=Alto | Grocery=Alto              0.1409              0.2795   0.1250      0.8871 3.1734    0.0856      6.3812
+                    Channel=Retail | Fresh=Baixo    Detergents_Paper=Alto | Milk=Alto              0.1409              0.2409   0.1045      0.7419 3.0797    0.0706      2.9415
+         Delicassen=Alto | Detergents_Paper=Alto             Grocery=Alto | Milk=Alto              0.1409              0.2568   0.1114      0.7903 3.0774    0.0752      3.5444
+Detergents_Paper=Alto | Milk=Alto | Region=Outra                       Channel=Retail              0.1750              0.3227   0.1659      0.9481 2.9376    0.1094     13.0375
+                      Fresh=Baixo | Grocery=Alto    Detergents_Paper=Alto | Milk=Alto              0.1477              0.2409   0.1045      0.7077 2.9376    0.0690      2.5969
+               Detergents_Paper=Alto | Milk=Alto                       Channel=Retail              0.2409              0.3227   0.2227      0.9245 2.8647    0.1450      8.9739
+            Detergents_Paper=Alto | Region=Outra        Channel=Retail | Grocery=Alto              0.2409              0.2614   0.1795      0.7453 2.8515    0.1166      2.8998
+                   Channel=Retail | Frozen=Baixo Detergents_Paper=Alto | Grocery=Alto              0.1341              0.2795   0.1068      0.7966 2.8497    0.0693      3.5422
+                    Channel=Retail | Fresh=Baixo                Detergents_Paper=Alto              0.1409              0.3341   0.1341      0.9516 2.8484    0.0870     13.7621
+          Fresh=Baixo | Grocery=Alto | Milk=Alto                       Channel=Retail              0.1091              0.3227   0.1000      0.9167 2.8404    0.0648      8.1273
+                           Detergents_Paper=Alto        Channel=Retail | Grocery=Alto              0.3341              0.2614   0.2477      0.7415 2.8370    0.1604      2.8574
+                Channel=Retail | Delicassen=Alto             Grocery=Alto | Milk=Alto              0.1477              0.2568   0.1068      0.7231 2.8155    0.0689      2.6837
+                      Fresh=Baixo | Grocery=Alto                Detergents_Paper=Alto              0.1477              0.3341   0.1386      0.9385 2.8090    0.0893     10.8210
+         Delicassen=Alto | Detergents_Paper=Alto                         Grocery=Alto              0.1409              0.3341   0.1318      0.9355 2.8001    0.0847     10.3216
+               Detergents_Paper=Alto | Milk=Alto                         Grocery=Alto              0.2409              0.3341   0.2227      0.9245 2.7673    0.1422      8.8233
+
+TOP 10 ITEMSETS MAIS FREQUENTES (tamanho >= 2)
+                                itemset  support
+          Channel=Horeca | Region=Outra   0.4795
+         Channel=Horeca | Grocery=Baixo   0.3341
+Channel=Horeca | Detergents_Paper=Baixo   0.3318
+            Channel=Horeca | Milk=Baixo   0.3250
+Channel=Horeca | Detergents_Paper=Medio   0.2932
+ Channel=Retail | Detergents_Paper=Alto   0.2818
+   Detergents_Paper=Alto | Grocery=Alto   0.2795
+         Channel=Horeca | Grocery=Medio   0.2705
+           Channel=Horeca | Frozen=Alto   0.2705
+          Channel=Retail | Grocery=Alto   0.2614
